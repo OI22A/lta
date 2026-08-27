@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4CA3BAC9-0A08-1B92-BED7-B0AE888CE79F" name="ROL">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:39:27 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_rol" id="04A835FA-D0F2-42D1-42A5-1B98D055B0A5">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:39:32 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="85E15679-5A92-0B61-531E-9B40517F2814">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:42:25 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion" id="93FDB706-22BC-F728-F5CE-38ECECB35DE9">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:42:46 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CB8E0419-B6F7-FDAC-DC84-27DA2FD7B06F" name="ROL PK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:42:40 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>04A835FA-D0F2-42D1-42A5-1B98D055B0A5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

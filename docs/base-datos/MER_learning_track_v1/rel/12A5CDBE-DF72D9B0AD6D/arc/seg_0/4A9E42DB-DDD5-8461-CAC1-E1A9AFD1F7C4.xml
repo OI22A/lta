@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="4A9E42DB-DDD5-8461-CAC1-E1A9AFD1F7C4" name="FKArc_1">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>AFAB8468-429E-976C-88E9-50AC27419DE3</table>
+<fkeys>
+<fkeyID>6C4361F6-9196-E871-1E8A-BC79FE41A22F</fkeyID>
+<fkeyID>E4DBE1F8-1EF1-D295-3717-D49333925F53</fkeyID>
+<fkeyID>A8D0B829-004A-04C6-6BC1-13B3128D3D2D</fkeyID>
+</fkeys>
+</FKArc>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E4DBE1F8-1EF1-D295-3717-D49333925F53" containerWithKeyObject="0210DB10-1128-340B-E2D3-92CDBC561D48" localFKIndex="1990430E-24A9-ABDD-A6A8-4A9EA0740439" name="IMAGEN_CONTENIDO_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>F869C199-EC5C-CE53-7205-A04366CA8D0B</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<referredTableLongName>CONTENIDO</referredTableLongName>
+<arc>4A9E42DB-DDD5-8461-CAC1-E1A9AFD1F7C4</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AFAB8468-429E-976C-88E9-50AC27419DE3</referredTableID>
+<keyObject>C073453A-E812-B5D1-FBD9-B9D9DC6C5223</keyObject>
+<referredKeyID>C073453A-E812-B5D1-FBD9-B9D9DC6C5223</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_contenido</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

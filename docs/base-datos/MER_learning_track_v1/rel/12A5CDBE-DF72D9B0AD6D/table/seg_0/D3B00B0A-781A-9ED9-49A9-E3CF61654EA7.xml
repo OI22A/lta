@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D3B00B0A-781A-9ED9-49A9-E3CF61654EA7" name="SECCION">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>BC0ECFE1-F4D2-10E8-A8D7-BBF1AF59E62C</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_seccion" id="7910B1F9-4968-796B-157D-729A9D77C5D8">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>2983B8CC-E222-E399-EEC1-C89D8D4C0D6C</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="530F10D8-6040-F12C-43EB-2BB58B6A9D86">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>00FA24E6-0BF6-60CA-ED48-B6DC1092CDC4</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MATERIA_id_materia" id="8FA993CC-D56F-6C30-4430-0AB7645857D4">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>0AFCA35F-5A7C-16AF-7DF3-C080F345D222</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F4E358DF-AA64-A2E3-6CD9-B4D1F6FE0B64" referredColumn="13172B61-2EDD-5A4C-1D93-B1CFB532B970"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EB4FA0A1-3C9C-11AD-4271-68B673B9C60A" name="SECCION_PK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>5326F749-3EE1-7591-9257-C8D1845159BD</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7910B1F9-4968-796B-157D-729A9D77C5D8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FC4D670F-7C4F-3020-B2EF-3642CA0C3E80" name="SECCION_MATERIA_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>596D504C-4066-989B-57CD-294E3EB3F663</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8FA993CC-D56F-6C30-4430-0AB7645857D4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

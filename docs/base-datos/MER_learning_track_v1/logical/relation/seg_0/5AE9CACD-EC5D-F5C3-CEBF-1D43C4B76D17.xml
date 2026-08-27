@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PERSONA_INTENTO" directorySegmentName="seg_0" id="5AE9CACD-EC5D-F5C3-CEBF-1D43C4B76D17">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 02:28:24 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<sourcePk>EA6E7994-332F-46FB-69D2-AF42E2D188F3</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>hace</nameOnSource>
+<nameOnTarget>tiene </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3B17FCF9-B3CD-9C63-E8D3-03F1107AF87D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2782239F-0DF8-24F0-4EE8-75C21E3B6C85</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

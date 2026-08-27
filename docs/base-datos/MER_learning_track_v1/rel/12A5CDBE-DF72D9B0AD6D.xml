@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" mainViewID="4E7AC9CB-015C-CAEB-64EA-B8A7FD9390AC">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:33 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>32076570-2523-435C-2E92-BF29817DFF70</selectedRDBMSSite>
+</relationalModel>

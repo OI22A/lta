@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E1FAB613-2ED7-57FA-1557-C6A74848CE6A" name="IMAGEN">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 02:54:09 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>69EED1B2-8825-0958-22A8-EFF4EF25F49E</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+</Entity>

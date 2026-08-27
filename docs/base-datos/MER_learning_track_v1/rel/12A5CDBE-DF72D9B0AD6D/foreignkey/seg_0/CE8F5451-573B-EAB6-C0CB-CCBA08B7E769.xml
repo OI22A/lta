@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CE8F5451-573B-EAB6-C0CB-CCBA08B7E769" containerWithKeyObject="B7482FC4-F9AC-8EEB-644E-EC2A2B53CB4F" localFKIndex="25EC4D41-F1BD-DB28-39BE-D11BFCAA15F2" name="ROL_PERMISO_PERMISO_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>9ECEED54-5078-BD61-157A-3132080F0964</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<referredTableLongName>PERMISO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8565AE33-4603-8C7A-B0EE-F327761756FA</referredTableID>
+<keyObject>B2508053-28C9-D041-9C08-56D86BDDCD51</keyObject>
+<referredKeyID>B2508053-28C9-D041-9C08-56D86BDDCD51</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_permiso</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8565AE33-4603-8C7A-B0EE-F327761756FA" name="PERMISO">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>9199575D-C7B7-E3CF-485F-F70863380058</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_permiso" id="88A400AD-2591-770D-51CB-7E9EE92C13AE">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>3D1D35C7-E2D3-8B8B-8745-E3359E66F40E</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_permiso" id="211FBB31-74A8-BF9C-CABC-FE059E3BC9CE">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>1A42351A-1B54-1EB8-0E2D-130FDF54DD6E</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="EC261C80-AC0B-04D6-B3B8-FE0277781C49">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>B8F378AB-78C1-2D80-211C-FB32899CD093</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B2508053-28C9-D041-9C08-56D86BDDCD51" name="PERMISO_PK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>51D5C71B-9DDF-F576-0263-2CFE509ECA19</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="88A400AD-2591-770D-51CB-7E9EE92C13AE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

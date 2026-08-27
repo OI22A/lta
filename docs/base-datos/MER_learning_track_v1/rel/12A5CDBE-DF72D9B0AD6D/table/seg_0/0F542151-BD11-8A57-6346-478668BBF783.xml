@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0F542151-BD11-8A57-6346-478668BBF783" name="EXAMEN">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>0397C30C-A28A-6B26-BD96-D9BB3FAFCC46</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_evaluacion" id="FF26B584-A177-7231-27AB-A885A27BC5CE">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>F639C901-980F-1E23-0486-39420DD242AC</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="06EC7DF1-0618-5032-9ED9-CC419CF6B023" referredColumn="6944ECFF-0E26-BFD3-7C92-E67DD79EF252"/>
+</associations>
+</Column>
+<Column name="id_examen" id="F2D24FDF-E360-F3F4-73CA-790D2BC3BB78">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>AA6A2FBB-C2A8-5F50-242F-DCE1ACEAFBA2</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_examen" id="F5E40A0D-65AD-E9BB-64E3-BAABA9D1A3CF">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>23C027DA-932B-6AE8-4DDB-1C01837C9F28</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="semestre" id="C1CCFAF2-D5E7-4C33-BFDF-194965F7F44A">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>04F99307-639C-8C74-332B-024F3B984F29</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MATERIA_id_materia" id="5418BDB2-DF69-85E2-B213-6659A9650560">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>2F309521-DF1B-40C0-6423-9105C21023A6</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3F6F417D-26E4-1208-6DD2-65B588F4C880" referredColumn="13172B61-2EDD-5A4C-1D93-B1CFB532B970"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FF89880B-A569-8604-7C8B-1EA28D9C7476" name="EXAMEN_PK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>E9E5C666-36F7-3C7E-A2F8-5117F3AD9683</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FF26B584-A177-7231-27AB-A885A27BC5CE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DCB8A779-C08D-1C95-8388-FEB19FD4FEF4" name="EXAMEN_PKv1">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>B7F113A6-6A25-F442-EEFA-3816C936A527</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F2D24FDF-E360-F3F4-73CA-790D2BC3BB78"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AEBD8D37-94FA-EB8D-10F0-D80FE3C74A6B" name="EXAMEN_EVALUCION_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>9C476F8C-A091-6669-D82A-AB4517DA0EB5</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FF26B584-A177-7231-27AB-A885A27BC5CE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E1FEDBE8-456A-E7AA-7415-10789B04B00D" name="EXAMEN_MATERIA_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>2FC391C1-07FF-8F7D-8446-660748B882AA</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5418BDB2-DF69-85E2-B213-6659A9650560"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

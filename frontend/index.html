@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LTA-Proyecto</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <main class="container-main">
+        <!-- Tarjeta blanca central que contiene todo -->
+        <div class="login-card">
+            
+            <div class="logo" id="logotipo-lt">🎓</div>
+            
+            <div id="texto-bienvenida">
+                <h2>Bienvenido</h2>
+                <p>Acceso al Portal Learn Tracking</p>
+            </div>
+            
+            <!-- Selector de tipo de usuario -->
+            <div id="swap-boton">
+                <button id="estud-swap-btn" class="active">🎓 Estudiantes</button>
+                <button id="admin-swap-btn">👤 Docentes/Admin</button>
+            </div>
+            
+            <!-- Campos de formulario -->
+            <div id="info-estudiante" class="form-group">
+                <label for="correo-info-estud">Correo Electrónico</label>
+                <div class="input-container">
+                    <input id="correo-info-estud" type="email" placeholder="✉️ estudiante@ejemplo.com">
+                </div>
+
+                <label for="pwd-info-estud">Contraseña</label>
+                <div class="input-container">
+                    <input id="pwd-info-estud" type="password" placeholder="🔒 ••••••••">
+                </div>
+            </div>
+            
+            <div id="info-profesor">
+
+            </div>
+            
+            <!-- Botón principal de acción -->
+            <button id="btn-ingresar">Ingresar como Estudiante</button>
+            
+            <a id="olvide-contraseña" href="#">Olvidé mi contraseña</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Alianza ICETEX - Fondo Comunidades Negras</p>
+    </footer>
+    <button id="btn-ayuda">?</button>
+</body>
+</html>
+
+<!----
+
+Lo que tenia antes
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>LTA-Proyecto</title>
+        <link rel="stylesheet" href="css/index.css">
+    </head>
+    <body>
+                <div class="logo" id="logotipo-lt">
+                    🎓
+                </div>
+                <div id="texto-bienvenida">
+                    <p>Bienvenido</p>
+                    <p style="color: rgba(173, 189, 199, 0.92);">Acceso al portal Learn Tracking</p>
+                </div>
+                <div id="swap-boton">
+                    <button id="estud-swap-btn">Estudiantes</button>
+                    <button id="admin-swap-btn">Docentes/Admin</button>
+                </div>
+                <div id="info-estudiante">
+                    <label for="correo-info-estud">Correo Electrónico</label>
+                    <input id="correo-info-estud" type="email">
+
+                    <label for="pwd-info-estud">Contraseña</label>
+                    <input id="pwd-info-estud" type="password">
+                </div>
+                <div id="info-profesor">
+
+                </div>
+                <button id="btn-ingresar">Ingresar</button>
+                <a id="olvide-contraseña" href="#">Olvide mi contraseña</a>
+            <footer>
+                <p>Alianza ICETEX - Fondo Comunidades Negras</p>
+            </footer>
+    </body>
+</html>>

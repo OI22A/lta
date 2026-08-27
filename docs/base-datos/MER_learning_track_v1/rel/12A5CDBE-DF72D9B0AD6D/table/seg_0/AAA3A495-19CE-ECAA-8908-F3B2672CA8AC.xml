@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AAA3A495-19CE-ECAA-8908-F3B2672CA8AC" name="INTENTO_EVALUACION">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>2782239F-0DF8-24F0-4EE8-75C21E3B6C85</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_intento_evaluacion" id="1BE9A66A-2CAB-6512-8F1C-14CE24C372E9">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>352CC323-0046-DC4D-6343-BD28EA3E21BB</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_intento" id="D981BA10-9587-83D2-D77C-6D60D67B7D95">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>8F850601-1D78-3BA0-7F42-BAC87C47D34D</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="resultado_intento" id="DD62686B-C166-5E1A-6BD1-793DB9A9ED68">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>E3E0F10C-AA77-89DD-D094-48166D2A36F2</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PERSONA_id" id="A0DE8AFE-9F45-2390-2833-8E5B3CF34412">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>39A558B5-82E3-72F9-254C-F3531B842124</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="09A64412-EC16-3BF0-0496-D8096F2912E7" referredColumn="E2FA7BE5-35A2-B9E2-77E2-C5F79BF2532A"/>
+</associations>
+</Column>
+<Column name="EVALUCION_id" id="F3F726EF-5F18-41BD-5476-DE557019CF05">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>630CD6C1-18A4-A974-D189-D6A730CE40A0</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E90F67B5-951C-5DFA-9B3B-82C40E432C31" referredColumn="6944ECFF-0E26-BFD3-7C92-E67DD79EF252"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C287A987-3ACD-75BA-1E72-96E3002D7212" name="INTENTO_EVALUACION_PK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>969AC461-0511-051C-35F2-C3118B5E8497</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1BE9A66A-2CAB-6512-8F1C-14CE24C372E9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ADD81413-0591-FFAF-5309-48ADE9DE5497" name="INTENTO_EVALUACION_EVALUCION_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>7E3E4A6A-E8CE-C8EC-AB38-B27B6B2B389E</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F3F726EF-5F18-41BD-5476-DE557019CF05"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8C3E9073-ED2E-0765-D806-9AE9F256374B" name="INTENTO_EVALUACION_PERSONA_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>5AE9CACD-EC5D-F5C3-CEBF-1D43C4B76D17</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A0DE8AFE-9F45-2390-2833-8E5B3CF34412"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,47 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7A114AED-14D5-D911-7BEF-1C3526945C35" name="PERSONA_ROL">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 23:54:27 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_persona" id="4AFD45E8-9B00-E9FD-8AC1-CBF380CEF03B">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 23:54:48 UTC</createdTime>
+<generatorID>E4334438-4DB4-ABA4-3CD6-1A0F00A84ADC</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<referedAttribute>02206C38-7151-676B-9578-82B52438A20E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_rol" id="E921DBB9-9DC6-2DFD-B0B6-87A6C38CE893">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 23:55:59 UTC</createdTime>
+<generatorID>537B3BF6-6D37-E0CB-95B3-05B87BA8711E</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<referedAttribute>04A835FA-D0F2-42D1-42A5-1B98D055B0A5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

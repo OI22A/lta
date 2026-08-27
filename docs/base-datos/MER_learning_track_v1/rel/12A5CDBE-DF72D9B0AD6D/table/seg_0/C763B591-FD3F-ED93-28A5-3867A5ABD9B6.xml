@@ -1,0 +1,51 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C763B591-FD3F-ED93-28A5-3867A5ABD9B6" name="ARTICULO">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>855C326D-D2D4-5A9D-5855-6CF50A34D1E0</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_contenido" id="E7CDE813-C3A6-F841-3AE1-460D83741477">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>19894694-85C8-8AD2-3291-5E06D3CCE8D3</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6C4361F6-9196-E871-1E8A-BC79FE41A22F" referredColumn="5B476C3D-63D0-E97B-17FB-3CCA78174B27"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EDB40481-15A1-6A9C-C5E7-F77228FC2EEF" name="ARTICULO_PK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>85DD1442-CDAC-6729-B4FC-2AF652F97878</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E7CDE813-C3A6-F841-3AE1-460D83741477"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0AC66956-DE9E-7F8A-B0DD-E14BA82AF8FA" name="ARTICULO_CONTENIDO_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>3A549C85-0AE6-0346-F2B3-F7C0D19B52D2</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E7CDE813-C3A6-F841-3AE1-460D83741477"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

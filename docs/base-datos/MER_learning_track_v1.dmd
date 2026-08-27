@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="MER_learning_track_v1" id="6ECD2E3A-65FC-84C6-513D-0A892878DDD2" version="3.5">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:13:49 UTC</createdTime>
+<ownerDesignName>datadatadatabase</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>6ECD2E3A-65FC-84C6-513D-0A892878DDD2</designId>
+</OSDM_Design>

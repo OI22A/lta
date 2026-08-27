@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F4E358DF-AA64-A2E3-6CD9-B4D1F6FE0B64" containerWithKeyObject="D3B00B0A-781A-9ED9-49A9-E3CF61654EA7" localFKIndex="FC4D670F-7C4F-3020-B2EF-3642CA0C3E80" name="SECCION_MATERIA_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>596D504C-4066-989B-57CD-294E3EB3F663</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<referredTableLongName>MATERIA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>CD2925D8-9E69-7BEA-061F-3EFE6DD93B60</referredTableID>
+<keyObject>C307F837-2B1A-F63B-D9A7-5243DC53EF96</keyObject>
+<referredKeyID>C307F837-2B1A-F63B-D9A7-5243DC53EF96</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_materia</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3B17FCF9-B3CD-9C63-E8D3-03F1107AF87D" name="PERSONA">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:20:00 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_persona" id="02206C38-7151-676B-9578-82B52438A20E">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:20:12 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_identidad" id="907429D5-49D4-7E3E-A85F-49C71D34C98B">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:23:47 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="4F8E420A-0AD3-C1AC-766E-836B7AF93938">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:29:25 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="password_hash" id="A8ACAA09-E03D-E34D-B255-35902F3364C3">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:29:42 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EA6E7994-332F-46FB-69D2-AF42E2D188F3" name="USER PK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:23:28 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>02206C38-7151-676B-9578-82B52438A20E</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="F7CA36C7-1AD2-77C0-3C0B-F5FEFBF73AC2" name="DOC IDENTIDAD">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:28:17 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<newElementsIDs>907429D5-49D4-7E3E-A85F-49C71D34C98B</newElementsIDs>
+<usedAttributes>
+<attributeRef>907429D5-49D4-7E3E-A85F-49C71D34C98B</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="BB73389C-09C4-BDD2-B128-36BFA11724CC" name="CORREO">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-05 01:30:18 UTC</createdTime>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<engineerTo>
+<item key="12A5CDBE-8EA8-E4ED-AC07-DF72D9B0AD6D" value="true"/>
+</engineerTo>
+<newElementsIDs>4F8E420A-0AD3-C1AC-766E-836B7AF93938</newElementsIDs>
+<usedAttributes>
+<attributeRef>4F8E420A-0AD3-C1AC-766E-836B7AF93938</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

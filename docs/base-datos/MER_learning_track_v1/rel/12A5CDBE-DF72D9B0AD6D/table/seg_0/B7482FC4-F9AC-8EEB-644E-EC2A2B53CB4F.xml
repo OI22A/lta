@@ -1,0 +1,66 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B7482FC4-F9AC-8EEB-644E-EC2A2B53CB4F" name="ROL_PERMISO">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>1B22F4EB-DC7D-A8EA-86E7-B9D19D6477DF</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ROL_id_rol" id="F757C8AB-BA51-FD48-3231-5E1FCBB18979">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>42DCA100-3F64-D121-92E7-D7E1C7C3672F</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5D6261A9-4112-4971-9582-ABD61E7C800A" referredColumn="7D3FE292-D9AB-3A99-9A9B-BD47D97C1B37"/>
+</associations>
+</Column>
+<Column name="PERMISO_id_permiso" id="8AC6D908-FB31-AEB3-EDC5-E82D5100E913">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>1AA68380-7CBF-521A-9F0E-4C41EEE66B22</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CE8F5451-573B-EAB6-C0CB-CCBA08B7E769" referredColumn="88A400AD-2591-770D-51CB-7E9EE92C13AE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="25EC4D41-F1BD-DB28-39BE-D11BFCAA15F2" name="ROL_PERMISO_PERMISO_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>9ECEED54-5078-BD61-157A-3132080F0964</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8AC6D908-FB31-AEB3-EDC5-E82D5100E913"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="78C2FBF4-3286-563B-7453-F9E82139134D" name="ROL_PERMISO_ROL_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 00:49:40 UTC</createdTime>
+<generatorID>AEB0C563-9BB1-00A4-6AFA-DE94E6D18F62</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F757C8AB-BA51-FD48-3231-5E1FCBB18979"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

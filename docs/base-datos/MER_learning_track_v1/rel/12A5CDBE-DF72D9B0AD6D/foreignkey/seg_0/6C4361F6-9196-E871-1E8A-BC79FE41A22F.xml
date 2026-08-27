@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="6C4361F6-9196-E871-1E8A-BC79FE41A22F" containerWithKeyObject="C763B591-FD3F-ED93-28A5-3867A5ABD9B6" localFKIndex="0AC66956-DE9E-7F8A-B0DD-E14BA82AF8FA" name="ARTICULO_CONTENIDO_FK">
+<createdBy>HOGAR</createdBy>
+<createdTime>2026-01-06 03:34:55 UTC</createdTime>
+<generatorID>3A549C85-0AE6-0346-F2B3-F7C0D19B52D2</generatorID>
+<ownerDesignName>MER_learning_track_v1</ownerDesignName>
+<referredTableLongName>CONTENIDO</referredTableLongName>
+<arc>4A9E42DB-DDD5-8461-CAC1-E1A9AFD1F7C4</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AFAB8468-429E-976C-88E9-50AC27419DE3</referredTableID>
+<keyObject>C073453A-E812-B5D1-FBD9-B9D9DC6C5223</keyObject>
+<referredKeyID>C073453A-E812-B5D1-FBD9-B9D9DC6C5223</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_contenido</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
